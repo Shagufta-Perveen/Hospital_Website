@@ -1,0 +1,100 @@
+{% extends 'main/base.html' %}
+{% block title %}Home - City Hospital{% endblock %}
+{% block content %}
+  <section class="hero">
+    <h2>Welcome to City Hospital</h2>
+    <p>Your Health is Our Priority</p>
+    <p style="font-size: 1.1rem; margin-top: 1.5rem;">We provide comprehensive healthcare services with compassion and excellence.</p>
+    <a href="{% url 'main:services' %}" class="btn">Explore Services</a>
+    <a href="{% url 'main:contact' %}" class="btn btn-secondary">Get in Touch</a>
+  </section>
+
+  <section>
+    <h2>Why Choose City Hospital?</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>🏥 Expert Team</h3>
+        <p>Our team consists of highly qualified doctors and medical professionals with years of experience.</p>
+      </div>
+      <div class="service-card">
+        <h3>🔬 Advanced Technology</h3>
+        <p>Equipped with state-of-the-art medical equipment and diagnostic facilities for accurate treatment.</p>
+      </div>
+      <div class="service-card">
+        <h3>💚 Patient Care</h3>
+        <p>We prioritize your well-being and provide compassionate care at every step of your treatment.</p>
+      </div>
+      <div class="service-card">
+        <h3>⏰ 24/7 Available</h3>
+        <p>Our emergency department is open 24 hours a day, 7 days a week for your convenience.</p>
+      </div>
+      <div class="service-card">
+        <h3>💳 Affordable Services</h3>
+        <p>Competitive pricing with flexible payment options to make healthcare accessible to all.</p>
+      </div>
+      <div class="service-card">
+        <h3>🎯 Quality Assurance</h3>
+        <p>Strict quality standards and regular audits ensure the best patient outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Medical Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>General Medicine</h3>
+        <p>Comprehensive medical care for acute and chronic conditions with experienced physicians.</p>
+      </div>
+      <div class="service-card">
+        <h3>Surgery</h3>
+        <p>Advanced surgical procedures performed by highly skilled surgeons using modern techniques.</p>
+      </div>
+      <div class="service-card">
+        <h3>Pediatrics</h3>
+        <p>Specialized care for infants, children, and adolescents in a child-friendly environment.</p>
+      </div>
+      <div class="service-card">
+        <h3>Obstetrics & Gynecology</h3>
+        <p>Complete maternal and women's health services with dedicated nursing staff.</p>
+      </div>
+      <div class="service-card">
+        <h3>Cardiology</h3>
+        <p>Expert cardiac care with advanced diagnostic and interventional facilities.</p>
+      </div>
+      <div class="service-card">
+        <h3>Emergency Care</h3>
+        <p>Rapid response emergency services available 24/7 with trained trauma teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Statistics</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>25+</h3>
+        <p>Years of Excellence in Healthcare</p>
+      </div>
+      <div class="service-card">
+        <h3>50,000+</h3>
+        <p>Happy Patients Served</p>
+      </div>
+      <div class="service-card">
+        <h3>100+</h3>
+        <p>Experienced Medical Professionals</p>
+      </div>
+      <div class="service-card">
+        <h3>15+</h3>
+        <p>Specialized Departments</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="text-align: center; background: var(--light-bg); padding: 3rem; border-radius: 8px;">
+    <h2>Ready to Get Started?</h2>
+    <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2rem;">Schedule your appointment today or visit us for emergency care.</p>
+    <a href="{% url 'main:contact' %}" class="btn">Contact Us Now</a>
+    <a href="{% url 'main:about' %}" class="btn btn-secondary">Learn More About Us</a>
+  </section>
+{% endblock %}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+venv/
+.venv/
+ENV/
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Editor backups
+*~
+*.swp
+
+# Node modules (if any)
+node_modules/
+
+# Coverage
+htmlcov/
+.coverage
+
+# env files
+.env
+
+# IDE
+.idea/

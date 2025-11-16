@@ -1,0 +1,15 @@
+{% extends 'main/base.html' %}
+{% block title %}About — City Hospital{% endblock %}
+{% block content %}
+  <h2>About City Hospital</h2>
+  <p>City Hospital has been serving the community since 1990. Our mission is to provide excellent healthcare services.</p>
+
+  <h3>Our Services</h3>
+  <ul>
+    <li>Cardiology</li>
+    <li>Pediatrics</li>
+    <li>Orthopedics</li>
+  </ul>
+
+  <p><a href="{% url 'main:index' %}">Back to Home</a></p>
+{% endblock %}

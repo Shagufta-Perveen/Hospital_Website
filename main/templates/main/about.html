@@ -1,0 +1,118 @@
+{% extends 'main/base.html' %}
+{% block title %}About Us - City Hospital{% endblock %}
+{% block content %}
+  <section class="hero" style="padding: 4rem 2rem;">
+    <h2>About City Hospital</h2>
+    <p>Committed to Providing Excellence in Healthcare Since 1995</p>
+  </section>
+
+  <section>
+    <h2>Our Story</h2>
+    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light); max-width: 800px; margin: 2rem auto;">
+      Founded in 1995, City Hospital has been a beacon of healthcare excellence in our community for over two decades. 
+      What started as a small clinic with a handful of doctors has grown into a full-fledged multi-specialty hospital 
+      with state-of-the-art facilities and a dedicated team of over 100 medical professionals.
+    </p>
+  </section>
+
+  <section>
+    <h2>Our Mission & Vision</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+      <div style="background: var(--light-bg); padding: 2rem; border-radius: 8px; border-left: 4px solid var(--secondary-color);">
+        <h3 style="color: var(--secondary-color); margin-bottom: 1rem;">Our Mission</h3>
+        <p>To provide high-quality, compassionate healthcare services that are accessible and affordable to all members of our community, regardless of their socioeconomic status.</p>
+      </div>
+      <div style="background: var(--light-bg); padding: 2rem; border-radius: 8px; border-left: 4px solid var(--accent-color);">
+        <h3 style="color: var(--accent-color); margin-bottom: 1rem;">Our Vision</h3>
+        <p>To be the leading healthcare provider in the region, known for innovation, excellence, and unwavering commitment to patient care and community health.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Core Values</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>❤️ Compassion</h3>
+        <p>We treat every patient with empathy and understanding, recognizing that their health and well-being are paramount.</p>
+      </div>
+      <div class="service-card">
+        <h3>🎯 Excellence</h3>
+        <p>We maintain the highest standards of medical practice and continuously pursue improvements in all aspects of our service.</p>
+      </div>
+      <div class="service-card">
+        <h3>🤝 Integrity</h3>
+        <p>We operate with transparency, honesty, and ethical principles in all our dealings and patient interactions.</p>
+      </div>
+      <div class="service-card">
+        <h3>🚀 Innovation</h3>
+        <p>We embrace new medical technologies and treatment methodologies to provide cutting-edge healthcare solutions.</p>
+      </div>
+      <div class="service-card">
+        <h3>🌍 Community</h3>
+        <p>We actively engage with our community and contribute to public health initiatives and wellness programs.</p>
+      </div>
+      <div class="service-card">
+        <h3>📚 Education</h3>
+        <p>We support medical education and training programs to develop the next generation of healthcare professionals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Leadership Team</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <div class="team-member-image">👨‍⚕️</div>
+        <div class="team-member-info">
+          <h3>Dr. James Mitchell</h3>
+          <p class="role">Chief Medical Officer</p>
+          <p>20+ years of experience in hospital management and medical practice.</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-member-image">👩‍⚕️</div>
+        <div class="team-member-info">
+          <h3>Dr. Sarah Johnson</h3>
+          <p class="role">Chief Nursing Officer</p>
+          <p>Expert in nursing leadership and patient care excellence.</p>
+        </div>
+      </div>
+      <div class="team-member">
+        <div class="team-member-image">👨‍💼</div>
+        <div class="team-member-info">
+          <h3>Robert Chen</h3>
+          <p class="role">Hospital Administrator</p>
+          <p>Specialized in healthcare administration and operations management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Awards & Recognition</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+      <div style="background: var(--white); padding: 2rem; border-radius: 8px; text-align: center; box-shadow: var(--shadow);">
+        <p style="font-size: 2rem; margin-bottom: 1rem;">🏆</p>
+        <h3>Best Hospital Award 2023</h3>
+        <p>Recognized for excellence in patient care and medical services.</p>
+      </div>
+      <div style="background: var(--white); padding: 2rem; border-radius: 8px; text-align: center; box-shadow: var(--shadow);">
+        <p style="font-size: 2rem; margin-bottom: 1rem;">⭐</p>
+        <h3>Patient Choice Award</h3>
+        <p>Highest patient satisfaction rating for three consecutive years.</p>
+      </div>
+      <div style="background: var(--white); padding: 2rem; border-radius: 8px; text-align: center; box-shadow: var(--shadow);">
+        <p style="font-size: 2rem; margin-bottom: 1rem;">🏅</p>
+        <h3>Quality Excellence Certification</h3>
+        <p>Certified for maintaining highest healthcare quality standards.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="text-align: center; background: var(--light-bg); padding: 3rem; border-radius: 8px;">
+    <h2>Let's Work Together</h2>
+    <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2rem;">Have questions about our hospital or services? Feel free to reach out.</p>
+    <a href="{% url 'main:contact' %}" class="btn">Contact Us</a>
+  </section>
+{% endblock %}
